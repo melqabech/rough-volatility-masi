@@ -1,0 +1,11 @@
+numpy==2.5.3
+pandas==3.0.5
+scipy==1.18.1
+matplotlib==3.11.2
+arch==9.0.0          # données de référence S&P 500 / Nasdaq / VIX
+openpyxl             # lecture des exports Excel de la Bourse de Casablanca
+pytest
+nbformat
+nbconvert
+ipykernel
+# rapport PDF : pdflatex (TeX Live) doit être installé sur le système

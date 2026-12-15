@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+reports/*.aux
+reports/*.log
+reports/*.out
+data/processed/ii_table_fast.npz
